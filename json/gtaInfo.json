@@ -1,0 +1,63 @@
+{
+  "game": {
+    "title": "Grand Theft Auto VI",
+    "shortTitle": "GTA 6",
+    "developer": "Rockstar Games",
+    "publisher": "Rockstar Games",
+    "genre": [
+      "Action-adventure",
+      "Open-world",
+      "Crime"
+    ],
+    "platforms": [
+      "PlayStation 5",
+      "Xbox Series X",
+      "Xbox Series S"
+    ],
+    "releaseDate": "2026-11-19",
+    "setting": "Leonida",
+    "inspiredBy": "Florida, USA"
+  },
+  "characters": [
+    {
+      "id": 1,
+      "name": "Lucia Caminos",
+      "role": "Protagonist",
+      "description": "One of the two main protagonists of GTA VI."
+    },
+    {
+      "id": 2,
+      "name": "Jason Duval",
+      "role": "Protagonist",
+      "description": "One of the two main protagonists who partners with Lucia."
+    }
+  ],
+  "locations": [
+    {
+      "id": 1,
+      "name": "Vice City",
+      "region": "Leonida",
+      "description": "A vibrant fictional city inspired by Miami."
+    },
+    {
+      "id": 2,
+      "name": "Leonida Keys",
+      "region": "Leonida",
+      "description": "A tropical island region."
+    },
+    {
+      "id": 3,
+      "name": "Port Gellhorn",
+      "region": "Leonida",
+      "description": "A coastal area with a distinct local atmosphere."
+    }
+  ],
+  "features": [
+    "Open-world exploration",
+    "Dual protagonists",
+    "Vehicles and driving",
+    "Criminal activities",
+    "Dynamic environments",
+    "Story-driven gameplay"
+  ]
+}
